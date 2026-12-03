@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#100914">
+  <meta name="description" content="Top up Robux lebih mudah bersama TAMA STORE. Pilih paket, scan QRIS, lalu konfirmasi melalui WhatsApp.">
+  <title>TAMA STORE — Top Up Robux</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline"><span></span> TAMA STORE <i>•</i> TOP UP ROBUX <i>•</i> LAYANAN ROBLOX <span></span></div>
+  <header class="site-header wrap">
+    <a class="brand" href="#home" aria-label="TAMA STORE">TAMA<span>STORE</span><small>ROBLOX TOP UP & SERVICE</small></a>
+    <nav><a href="#topup">Top Up</a><a href="#cara">Cara Order</a><a href="#layanan">Layanan</a></nav>
+    <a class="contact-link" href="https://wa.me/6289515000822" target="_blank" rel="noopener">Hubungi CS <b>↗</b></a>
+  </header>
+
+  <main class="wrap" id="home">
+    <section class="hero">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="live-dot"></span> TOKO ONLINE TAMA STORE</div>
+        <h1>Top up Robux<br><span>jadi lebih mudah.</span></h1>
+        <p>Pilih paket Robux sesuai kebutuhanmu. Masukkan username, lakukan pembayaran QRIS, lalu konfirmasi pesanan langsung ke admin.</p>
+        <div class="hero-buttons"><a class="button button-primary" href="#topup">Pilih Paket Robux <b>↓</b></a><a class="button button-ghost" href="#cara">Cara pemesanan</a></div>
+        <div class="trust-line"><span>✓ Cukup username</span><span>✓ Pembayaran QRIS</span><span>✓ Bantuan WhatsApp</span></div>
+      </div>
+      <div class="hero-visual"><img src="assets/banner-tama-store.png" alt="Banner TAMA STORE Roblox" loading="eager" fetchpriority="high" decoding="async"></div>
+    </section>
+
+    <section class="benefits" aria-label="Keunggulan TAMA STORE">
+      <article><span class="benefit-icon">01</span><div><b>Proses mudah</b><small>Ikuti langkah pemesanan yang tersedia.</small></div></article>
+      <article><span class="benefit-icon">02</span><div><b>Pilihan paket</b><small>Paket Robux dengan beberapa nominal.</small></div></article>
+      <article><span class="benefit-icon">03</span><div><b>Pembayaran QRIS</b><small>Gunakan aplikasi pembayaran pilihanmu.</small></div></article>
+      <article><span class="benefit-icon">04</span><div><b>Admin WhatsApp</b><small>Konfirmasi pesanan bersama admin.</small></div></article>
+    </section>
+
+    <section class="how-section section-card" id="cara">
+      <div class="section-heading"><div><span class="eyebrow">PANDUAN PEMESANAN</span><h2>Hanya 4 langkah sederhana</h2></div><p>Ikuti urutan berikut agar pesananmu tercatat dengan benar.</p></div>
+      <div class="steps">
+        <article><span>1</span><b>Isi username</b><small>Masukkan username Roblox tujuan dengan teliti.</small></article>
+        <article><span>2</span><b>Pilih paket</b><small>Tentukan jumlah Robux dan lihat total harga.</small></article>
+        <article><span>3</span><b>Bayar QRIS</b><small>Scan kode QRIS dan periksa nama penerima serta nominal.</small></article>
+        <article><span>4</span><b>Konfirmasi</b><small>Kirim detail pesanan dan bukti pembayaran ke admin.</small></article>
+      </div>
+    </section>
+
+    <section class="order-section" id="topup">
+      <div class="section-heading order-heading"><div><span class="eyebrow">FORM PEMESANAN</span><h2>Pesan Robux kamu</h2></div><p>Lengkapi data di bawah ini untuk melanjutkan pesanan.</p></div>
+      <div class="order-grid">
+        <div class="order-main">
+          <section class="section-card form-card">
+            <div class="card-title"><span class="number">01</span><div><h3>Username Roblox</h3><p>Masukkan username akun yang akan menerima Robux.</p></div></div>
+            <label for="username">USERNAME</label>
+            <div class="username-wrap"><span>@</span><input id="username" type="text" maxlength="20" autocomplete="off" spellcheck="false" placeholder="Contoh: usernameRoblox"><button id="clearName" type="button" aria-label="Hapus username">×</button></div>
+            <div class="account-choice">
+              <label class="account-option selected"><input type="radio" name="account" value="Akun Reguler" checked><span><b>Akun Reguler</b><small>Akun Roblox biasa</small></span><i>✓</i></label>
+              <label class="account-option"><input type="radio" name="account" value="Akun Roblox Kids"><span><b>Akun Roblox Kids</b><small>Akun dengan batasan usia</small></span><i>✓</i></label>
+            </div>
+            <p class="safe-note">Jangan pernah berikan password, kode OTP, atau kode login kepada siapa pun.</p>
+          </section>
+
+          <section class="section-card packages-card">
+            <div class="card-title"><span class="number">02</span><div><h3>Pilih paket Robux</h3><p>Pilih nominal yang sesuai dengan kebutuhanmu.</p></div></div>
+            <div class="package-tabs"><button class="tab active" type="button" data-tab="preset">Paket tersedia</button><button class="tab" type="button" data-tab="custom">Paket kustom</button></div>
+            <div class="packages" id="packages">
+              <button class="package selected" type="button" data-robux="420" data-price="25000"><small>PAKET PEMULA</small><strong>420 <i>Robux</i></strong><b>Rp25.000</b></button>
+              <button class="package" type="button" data-robux="840" data-price="50000"><small>PAKET FAVORIT</small><strong>840 <i>Robux</i></strong><b>Rp50.000</b></button>
+              <button class="package" type="button" data-robux="1680" data-price="100000"><small>PAKET REGULER</small><strong>1.680 <i>Robux</i></strong><b>Rp100.000</b></button>
+              <button class="package" type="button" data-robux="3360" data-price="200000"><small>PAKET VALUE</small><strong>3.360 <i>Robux</i></strong><b>Rp200.000</b></button>
+              <button class="package" type="button" data-robux="5880" data-price="350000"><small>PAKET PRO</small><strong>5.880 <i>Robux</i></strong><b>Rp350.000</b></button>
+              <button class="package" type="button" data-robux="8400" data-price="500000"><small>PAKET BESAR</small><strong>8.400 <i>Robux</i></strong><b>Rp500.000</b></button>
+              <button class="package" type="button" data-robux="11760" data-price="700000"><small>PAKET SULTAN</small><strong>11.760 <i>Robux</i></strong><b>Rp700.000</b></button>
+              <button class="package" type="button" data-robux="16800" data-price="1000000"><small>PAKET ULTIMATE</small><strong>16.800 <i>Robux</i></strong><b>Rp1.000.000</b></button>
+            </div>
+            <div class="custom-box" id="customBox" hidden><label for="customRobux">JUMLAH ROBUX</label><input id="customRobux" type="number" min="420" step="420" placeholder="Masukkan jumlah Robux"><p>Harga paket kustom akan dikonfirmasi oleh admin.</p><button class="button button-ghost" id="customContact" type="button">Tanyakan harga ke admin ↗</button></div>
+          </section>
+
+          <section class="section-card payment-card">
+            <div class="card-title"><span class="number">03</span><div><h3>Pembayaran QRIS</h3><p>Scan QRIS menggunakan e-wallet atau mobile banking.</p></div></div>
+            <div class="qris-box">
+              <div class="qris-top"><div class="qris-symbol">QRIS</div><div><b>QRIS TAMA STORE</b><small>Scan untuk melakukan pembayaran</small></div><span class="verified">✓</span></div>
+              <div class="qris-content"><span class="qris-label">TOTAL SESUAI PAKET</span><strong id="qrisAmount">Rp25.000</strong><span id="qrisRobux">420 Robux</span><img src="assets/qris-tama-store.png" alt="Kode QRIS pembayaran TAMA STORE" loading="lazy" decoding="async"><p>Pastikan nama merchant dan nominal pembayaran sudah benar sebelum menyelesaikan transaksi.</p></div>
+            </div>
+            <div class="payment-help">Setelah membayar, tekan tombol konfirmasi pesanan dan kirim bukti pembayaran kepada admin.</div>
+          </section>
+        </div>
+
+        <aside class="summary-card">
+          <div class="summary-title"><div><span class="eyebrow">DETAIL PESANAN</span><h3>Ringkasan kamu</h3></div><span class="summary-status">●</span></div>
+          <div class="summary-details"><div><span>Username</span><b id="sumUsername">Belum diisi</b></div><div><span>Jenis akun</span><b id="sumAccount">Akun Reguler</b></div><div><span>Paket</span><b id="sumRobux">420 Robux</b></div></div>
+          <div class="summary-total"><span>Total pembayaran</span><strong id="sumPrice">Rp25.000</strong><small>Nominal mengikuti paket yang dipilih.</small></div>
+          <button class="button button-primary order-button" id="orderBtn" type="button">Konfirmasi pesanan WhatsApp <b>↗</b></button>
+          <p class="summary-warning">Pesanan diproses setelah admin memeriksa detail dan pembayaran. Jangan kirim password atau OTP.</p>
+          <a class="summary-contact" href="https://wa.me/6289515000822" target="_blank" rel="noopener">Butuh bantuan? <b>Chat admin ↗</b></a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="layanan">
+      <div class="section-heading"><div><span class="eyebrow">TENTANG TOKO KAMI</span><h2>TAMA STORE</h2></div><p>Informasi toko dan layanan Roblox lainnya.</p></div>
+      <a class="banner-image" href="assets/banner-tama-store.png" target="_blank" rel="noopener"><img src="assets/banner-tama-store.png" alt="Banner TAMA STORE" loading="lazy" decoding="async"></a>
+      <div class="service-poster"><div><span class="eyebrow">LAYANAN LAINNYA</span><h3>Lihat pilihan layanan TAMA STORE</h3><p>Untuk informasi layanan lain, detail harga, dan ketentuan pengerjaan, silakan lihat poster atau tanyakan langsung kepada admin.</p><a class="button button-ghost" href="https://wa.me/6289515000822" target="_blank" rel="noopener">Tanya layanan lainnya ↗</a></div><a class="poster-image" href="assets/poster-layanan-tama.png" target="_blank" rel="noopener"><img src="assets/poster-layanan-tama.png" alt="Poster layanan Roblox TAMA STORE" loading="lazy" decoding="async"></a></div>
+    </section>
+
+    <section class="final-cta"><div><span class="eyebrow">TAMA STORE • ONLINE</span><h2>Butuh bantuan pemesanan?</h2><p>Admin TAMA STORE siap membantu melalui WhatsApp.</p></div><a class="button button-primary" href="https://wa.me/6289515000822" target="_blank" rel="noopener">Hubungi WhatsApp ↗</a></section>
+  </main>
+
+  <footer class="site-footer wrap"><a class="brand footer-brand" href="#home">TAMA<span>STORE</span><small>ROBLOX TOP UP & SERVICE</small></a><span>© 2026 TAMA STORE. Semua hak dilindungi.</span><a href="#home">Kembali ke atas ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
